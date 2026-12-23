@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio Cybersécurité</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Navigation ===== -->
+<nav aria-label="Navigation principale">
+  <div class="wrap">
+    <a class="logo" href="#accueil"><span class="ini" id="initiales">ZB</span><span id="nav-nom">Zakaria Bousihmad</span></a>
+    <ul>
+      <li><a href="#profil">Profil</a></li>
+      <li><a href="#outils">Compétences</a></li>
+      <li><a href="#parcours">Parcours</a></li>
+      <li><a href="#realisations">Réalisations</a></li>
+      <li><a href="#apprentissage">Portfolio d'apprentissage</a></li>
+      <li><a href="#labo">Labo</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===== Accueil ===== -->
+<header class="band hero" id="accueil">
+  <div class="wrap">
+    <div>
+      <div class="pills">
+        <span class="pill"><span class="dot"></span><span id="statut">En recherche de stage</span></span>
+        <span class="pill mono">BUT Informatique · 2e année</span>
+      </div>
+      <h1><span id="hero-nom">Prénom Nom</span><br><span class="grad">futur analyste en cybersécurité</span></h1>
+      <p class="lead">Étudiant en parcours DACS (spécialité cybersécurité) à l'IUT de Montpellier-Sète, je mène mes propres projets de sécurité : un serveur Ubuntu durci, des tests d'intrusion depuis Kali, un analyseur anti-phishing en Java et des CTF.</p>
+      <div class="btns">
+        <a class="btn" href="#realisations">Voir mes projets</a>
+        <a class="btn ghost" href="cv.pdf">Télécharger mon CV</a>
+      </div>
+    </div>
+
+    <div class="term" aria-label="Présentation façon terminal">
+      <div class="bar"><i></i><i></i><i></i><span>~/portfolio</span></div>
+      <pre id="terminal"></pre>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Profil ===== -->
+<section class="band" id="profil">
+  <div class="wrap two">
+    <div>
+      <h2>Qui suis-je ?</h2>
+      <p>Je suis en deuxième année de BUT Informatique à l'IUT de Montpellier-Sète, en parcours DACS (déploiement d'applications communicantes et sécurisées). J'ai découvert l'informatique au lycée avec la spécialité NSI, et j'ai tout de suite aimé comprendre comment les choses fonctionnent.</p>
+      <p>Je suis rigoureux et curieux : j'aime comprendre un système de bout en bout et faire les choses avec soin. En équipe, je m'organise pour que le travail avance sans conflit, avec Git, GitLab et des branches séparées.</p>
+      <p>Ce qui me plaît le plus, ce sont les réseaux, les systèmes et leur sécurité. Je mène mes propres projets (home lab, analyseur anti-phishing) et je participe à des CTF à l'IUT et sur Root Me. Je recherche un stage de 8 à 10 semaines à partir du 5 avril 2027, puis je souhaite intégrer une école d'ingénieur pour me spécialiser en cybersécurité.</p>
+      <div class="card" style="margin-top:22px">
+        <h3>Centres d'intérêt</h3>
+        <div class="chips" id="interets"></div>
+      </div>
+    </div>
+
+    <div class="stack-cards">
+      <div class="card idcard">
+        <h3>Fiche d'identité</h3>
+        <dl id="identite"></dl>
+      </div>
+      <div class="card">
+        <h3>Mes qualités</h3>
+        <div class="chips" id="traits"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Compétences techniques ===== -->
+<section class="band alt" id="outils">
+  <div class="wrap">
+    <h2>Compétences techniques</h2>
+    <p class="lead">Les langages et outils que j'utilise dans mes projets.</p>
+    <div class="skills-grid" id="outils-grille"></div>
+  </div>
+</section>
+
+<!-- ===== Parcours ===== -->
+<section class="band" id="parcours">
+  <div class="wrap">
+    <h2>Parcours</h2>
+    <p class="lead">De la découverte de la programmation à la sécurité des systèmes.</p>
+    <ol class="tl" id="frise"></ol>
+    <div class="card post">
+      <h3>Et après le BUT ?</h3>
+      <p>Je souhaite entrer en école d'ingénieur pour me spécialiser en cybersécurité, si possible avec une ouverture à l'international. D'ici là, je continue d'apprendre par la pratique avec mon home lab et la veille en cybersécurité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Réalisations ===== -->
+<section class="band alt" id="realisations">
+  <div class="wrap">
+    <h2>Réalisations</h2>
+    <p class="lead">Mes projets à l'IUT et ceux que je mène de mon côté, avec mon rôle et les preuves associées.</p>
+    <div class="groupe">
+      <h3 class="groupe-titre"><span class="num">IUT</span>Projets académiques</h3>
+      <p class="note">Réalisés dans le cadre du BUT, le plus souvent en équipe.</p>
+      <div class="projects" id="projets-academiques"></div>
+    </div>
+    <div class="groupe">
+      <h3 class="groupe-titre"><span class="num perso">Perso</span>Projets personnels</h3>
+      <p class="note">Menés de mon côté, en dehors des cours, pour progresser en cybersécurité.</p>
+      <div class="projects" id="projets-perso"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Portfolio d'apprentissage ===== -->
+<section class="band" id="apprentissage">
+  <div class="wrap">
+    <h2>Portfolio d'apprentissage</h2>
+    <p class="lead">Trois compétences du référentiel du BUT qui s'arrêtent au niveau 2, prouvées par mes projets de sécurité.</p>
+    <div class="tabs" role="tablist" id="onglets"></div>
+    <div id="competence"></div>
+    <p class="ethic">Éthique : je ne publie ni mot de passe, ni clé privée, ni adresse IP réelle, et je ne teste que mes propres machines.</p>
+  </div>
+</section>
+
+<!-- ===== Labo anti-phishing ===== -->
+<section class="band alt" id="labo">
+  <div class="wrap lab">
+    <div>
+      <h2>Labo : testez un lien</h2>
+      <p>Une version simplifiée des règles de mon analyseur anti-phishing. Collez une adresse : le lien n'est jamais ouvert, seul son texte est analysé dans votre navigateur.</p>
+      <form id="scan" autocomplete="off">
+        <label for="url" class="mono">Adresse à analyser</label>
+        <input id="url" type="text" value="http://paypa1-securite.com/login@verif" spellcheck="false">
+        <button class="btn" type="submit">Analyser</button>
+      </form>
+      <div class="ex">
+        <span class="note" style="margin:0">Exemples :</span>
+        <button type="button" data-u="https://www.iut-montpellier-sete.fr">site légitime</button>
+        <button type="button" data-u="http://192.168.4.20/banque/connexion">adresse IP</button>
+        <button type="button" data-u="https://bit.ly/colis-bloque-urgent">lien raccourci</button>
+      </div>
+    </div>
+    <div class="card res" aria-live="polite">
+      <div class="note" style="margin:0">Score de risque</div>
+      <div class="verdict" id="verdict">…</div>
+      <div class="meter"><div id="jauge"></div></div>
+      <div class="mono note" id="score" style="margin:0"></div>
+      <ul id="raisons"></ul>
+      <p class="note">Démonstration pédagogique : ces règles ne remplacent pas un vrai outil de sécurité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section class="band" id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Contact</h2>
+      <p>Je recherche un stage en cybersécurité ou en administration systèmes et réseaux. Écrivez-moi, je réponds rapidement.</p>
+      <div class="btns">
+        <button class="btn" id="copier" type="button">Copier mon e-mail</button>
+        <a class="btn ghost" href="cv.pdf">Mon CV</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/zakaria-b-7323ab3aa" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <ul class="links" id="liens"></ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="annee"></span> <span id="pied-nom">Prénom Nom</span> · BUT Informatique, IUT de Montpellier-Sète</span>
+    <span>Je ne teste que des infrastructures qui m'appartiennent.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
